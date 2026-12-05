@@ -14,3 +14,11 @@ and domain extension physics-informed neural networks (W-PINNs-DE), which can im
 and positivity conditions for density and pressure in the physics-informed model. Such models use fundamental PDEs along with entropy conditions as a total loss
 function for training purposes. This helps in building the model to solve the problems across the discontinuity, like an oblique and normal shock.
 Similarly, a much more complex two-dimensional, inviscid, steady problem of shock-reflection at an inlet Mach number of 2.9 is solved using the same method.
+
+### 2D Burgers Equation
+<img width="1277" height="690" alt="2DBurgersEquation" src="https://github.com/user-attachments/assets/78791881-f081-4b07-abfa-18cde5a0d975" />
+
+### Single Contact Discontinuity
+<img width="1247" height="712" alt="1SingleContactSingluarltiy" src="https://github.com/user-attachments/assets/ca021af1-92ad-4eb8-ada0-f7a1e4b2f76d" />
+<img width="1246" height="707" alt="2SingleContactSingluarltiy" src="https://github.com/user-attachments/assets/0f59f587-52b6-42fb-a76d-5e2bdcdfc842" />
+<img width="1247" height="712" alt="3SingleContactSingluarltiy" src="https://github.com/user-attachments/assets/3dd48ae5-d430-417d-8d74-cfc488ef962e" />
