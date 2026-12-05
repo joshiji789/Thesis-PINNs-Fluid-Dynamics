@@ -19,6 +19,5 @@ Similarly, a much more complex two-dimensional, inviscid, steady problem of shoc
 <img width="1277" height="690" alt="2DBurgersEquation" src="https://github.com/user-attachments/assets/78791881-f081-4b07-abfa-18cde5a0d975" />
 
 ### Single Contact Discontinuity
-<img width="1247" height="712" alt="1SingleContactSingluarltiy" src="https://github.com/user-attachments/assets/ca021af1-92ad-4eb8-ada0-f7a1e4b2f76d" />
-<img width="1246" height="707" alt="2SingleContactSingluarltiy" src="https://github.com/user-attachments/assets/0f59f587-52b6-42fb-a76d-5e2bdcdfc842" />
-<img width="1247" height="712" alt="3SingleContactSingluarltiy" src="https://github.com/user-attachments/assets/3dd48ae5-d430-417d-8d74-cfc488ef962e" />
+<img width="2481" height="1431" alt="Single_Contact_Discontinunity" src="https://github.com/user-attachments/assets/12e7814a-6ca4-4ca8-a631-c6fa80640b01" />
+
